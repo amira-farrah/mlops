@@ -68,7 +68,7 @@ jobs:
 
       - name: Build the image
         run: docker build -t $IMAGE:latest -t $IMAGE:${{ github.sha }} .
-
+      #update 1
       #update
       # the next two steps run only on the develop branch
       - name: Log in to GHCR
